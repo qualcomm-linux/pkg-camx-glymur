@@ -1,8 +1,9 @@
-camx-glymur (1.0.62-0qli1~bpo13+2~) UNRELEASED; urgency=medium
+camx-glymur (1.0.66+deb13-0qli1~) UNRELEASED; urgency=medium
 
-  * Unreleased changes
+  [ Agathe Porte ]
+  * New upstream release (261127)
 
- -- Debusine Action Bot <noreply@bot.invalid>  Wed, 25 Nov 2026 16:37:31 +0000
+ -- Agathe Porte <agathe.porte@oss.qualcomm.com>  Mon, 07 Dec 2026 18:52:37 +0100
 
 camx-glymur (1.0.62-0qli1~bpo13+1) trixie; urgency=medium
 
