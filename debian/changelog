@@ -1,8 +1,8 @@
-camx-glymur (1.0.67+deb14-0qli1~) UNRELEASED; urgency=medium
+camx-glymur (1.0.68+deb13-0qli1~) UNRELEASED; urgency=medium
 
-  * New upstream release (261206)
+  * New upstream release (261216)
 
- -- Qualcomm Camera Team <camx.deb.maintainers@qti.qualcomm.com>  Tue, 08 Dec 2026 15:59:49 +0530
+ -- Qualcomm Camera Team <camx.deb.maintainers@qti.qualcomm.com>  Mon, 21 Dec 2026 15:37:09 +0530
 
 camx-glymur (1.0.62-0qli1) unstable; urgency=medium
 
