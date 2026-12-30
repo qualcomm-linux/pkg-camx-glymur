@@ -1,8 +1,13 @@
 camx-glymur (1.0.70+deb14-0qli1~) UNRELEASED; urgency=medium
 
+  [ Qualcomm Camera Team ]
   * New upstream release (261224)
 
- -- Qualcomm Camera Team <camx.deb.maintainers@qti.qualcomm.com>  Mon, 28 Dec 2026 14:27:55 +0530
+  [ Agathe Porte ]
+  * d/watch: s/prebuilt_trixie/prebuilt_forky/
+  * Revert "d/watch: s/trixie/deb13/ and s/forky/deb14/"
+
+ -- Agathe Porte <agathe.porte@oss.qualcomm.com>  Wed, 30 Dec 2026 16:51:34 +0100
 
 camx-glymur (1.0.62-0qli1) unstable; urgency=medium
 
