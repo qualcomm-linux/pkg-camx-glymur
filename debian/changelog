@@ -1,10 +1,11 @@
-camx-glymur (1.0.70+deb13-0qli1~) UNRELEASED; urgency=medium
+camx-glymur (1.0.70+deb13-0qli1) trixie; urgency=medium
 
+  [ Agathe Porte ]
   * New upstream release (261224)
   * Revert "d/watch: s/trixie/deb13/ and s/forky/deb14/"
   * camx-glymur: install /etc/sensors/config/*.json
 
- -- Agathe Porte <agathe.porte@oss.qualcomm.com>  Thu, 31 Dec 2026 11:22:30 +0100
+ -- Debusine Action Bot <noreply@bot.invalid>  Thu, 31 Dec 2026 10:55:37 +0000
 
 camx-glymur (1.0.67+deb13-0qli1) trixie; urgency=medium
 
